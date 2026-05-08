@@ -1,3 +1,25 @@
+#personaje {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    bottom: 0;
+    left: 50px;
+    font-size: 40px;
+    line-height: 50px;
+}
+
+#obstaculo {
+    position: absolute;
+    bottom: 0;          
+    left: 100%;         
+    width: 50px;
+    height: 50px;
+    font-size: 40px;    
+    line-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}    
 
 .salto {
     animation: saltar 0.5s linear;
@@ -10,12 +32,21 @@
     100% { bottom: 0; }
 }
 
-/* Animación de obstáculo */
+
 .obstaculo-movimiento {
     animation: mover 2s infinite linear;
 }
 
 @keyframes mover {
-    from { right: -50px; }
-    to { right: 100%; }
+    0% { left: 100%; }
+    100% { left: -50px; }
+}
+
+#escena {
+    width: 600px;        
+    height: 200px;       
+    position: relative;  
+    margin: 20px auto;   
+    border-bottom: 2px solid #555; 
+    overflow: hidden;  
 }
